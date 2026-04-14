@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* HERO SECTION */
+
+        .hero {
+            height: 100vh;
+            background: url('./images/hair6.jpg') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            text-decoration: none;
+            background: bisque;
+            color: black;
+            padding: 12px 25px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: gold;
+        }
+
+        /* HOURS SECTION */
+        .hours-section {
+            display: flex;
+            background-color: #1a1e23;
+            color: #fff;
+        }
+
+        .hours-image {
+            width: 45%;
+        }
+
+        .hours-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hours-content {
+            width: 55%;
+            padding: 80px 8%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: left;
+        }
+
+        .hours-badge {
+            background-color: #000;
+            color: #daa00c;
+            display: inline-block;
+            padding: 8px 15px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 30px;
+            align-self: flex-start;
+        }
+
+        .hours-content h2 {
+            font-size: 38px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            color: #ffffff !important;
+            line-height: 1.2;
+            text-shadow: none !important;
+        }
+
+        .hours-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+        }
+
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #ffffff !important;
+        }
+
+        .hours-list li span {
+            color: #888888 !important;
+            font-weight: 400;
+        }
+
+        .hours-list li .closed {
+            color: #dda311 !important;
+            font-weight: bold;
+        }
+
+        @media (max-width: 900px) {
+            .hours-section {
+                flex-direction: column;
+            }
+
+            .hours-image,
+            .hours-content {
+                width: 100%;
+            }
+
+            .hours-image img {
+                height: 350px;
+            }
+        }
+
+        /* REVIEWS SECTION */
+        .reviews-section {
+            padding: 60px 0;
+            text-align: center;
+            background: #fdf5e6;
+            overflow: hidden;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .reviews-section h2 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        .reviews-container {
+            display: flex;
+            width: max-content;
+            animation: scroll-right 25s linear infinite;
+        }
+
+        .reviews-container:hover {
+            animation-play-state: paused;
+        }
+
+        .reviews-track {
+            display: flex;
+            gap: 30px;
+            padding: 0 15px;
+        }
+
+        .review-card {
+            background: white;
+            width: 320px;
+            border-radius: 15px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+        .review-card img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid bisque;
+            margin-bottom: 10px;
+        }
+
+        .review-card h3 {
+            margin: 0;
+            font-size: 22px;
+            color: #333;
+        }
+
+        .review-card p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .stars {
+            color: gold;
+            font-size: 24px;
+            margin-top: -5px;
+            margin-bottom: 10px;
+        }
+
+        @keyframes scroll-right {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./images/salon2.jpg" alt="Hair Salon Logo">
+        </div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="aboutUs.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="appointment.html">Appointment</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>About Us</h1>
+            <p>We provide the best hair and beauty services with expert professionals.</p>
+            <a href="index.html" class="btn">Go to Home</a>
+        </div>
+    </section>
+
+
+    <!-- WORKING HOURS SECTION -->
+
+    <section class="hours-section">
+
+        <div class="hours-image">
+            <img src="./images/cut1.webp" alt="Salon Tools & Equipment">
+        </div>
+
+        <div class="hours-content">
+            <div class="hours-badge">Working Hours</div>
+            <h2>Expert Stylists Are Waiting For You</h2>
+
+            <ul class="hours-list">
+                <li>Monday <span>09 AM - 09 PM</span></li>
+                <li>Tuesday <span>09 AM - 09 PM</span></li>
+                <li>Wednesday <span>09 AM - 09 PM</span></li>
+                <li>Thursday <span>09 AM - 09 PM</span></li>
+                <li>Friday <span>09 AM - 09 PM</span></li>
+                <li>Sat / Sun <span class="closed">CLOSED</span></li>
+            </ul>
+        </div>
+
+    </section>
+
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews-section">
+        <h2>Customer Reviews</h2>
+        <div class="reviews-container">
+            <!-- First track -->
+            <div class="reviews-track">
+                <div class="review-card">
+                    <img src="./images/art 2.jpg" alt="Customer">
+                    <h3>Sara Khan</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"Absolutely amazing service! My hair has never looked so good. The staff is highly professional
+                        and welcoming."</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/art 3.jpg" alt="Customer">
+                    <h3>Priya Singh</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"I had my bridal makeup done here and I couldn't be happier. They made me look and feel like a
+                        princess on my big day."</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/hair11.jpg" alt="Customer">
+                    <h3>Amit Verma</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"Great experience overall. The haircut and beard styling was top notch. Highly recommend their
+                        premium salon services."</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/hair15.jpg" alt="Customer">
+                    <h3>Neha Sharma</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"I regularly visit for keratin treatments and skin care. The quality of products they use is
+                        fantastic. Always satisfied!"</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/art 5.jpg" alt="Customer">
+                    <h3>Kritika</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"Loved the welcoming staff and beautiful interior. They really listened to what I wanted and the
+                        results were flawless."</p>
+                </div>
+            </div>
+            <!-- Second track (duplicate for infinite scroll) -->
+            <div class="reviews-track">
+                <div class="review-card">
+                    <img src="./images/art 2.jpg" alt="Customer">
+                    <h3>Sara Khan</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"Absolutely amazing service! My hair has never looked so good. The staff is highly professional
+                        and welcoming."</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/art 3.jpg" alt="Customer">
+                    <h3>Priya Singh</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"I had my bridal makeup done here and I couldn't be happier. They made me look and feel like a
+                        princess on my big day."</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/hair11.jpg" alt="Customer">
+                    <h3>Amit Verma</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"Great experience overall. The haircut and beard styling was top notch. Highly recommend their
+                        premium salon services."</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/hair15.jpg" alt="Customer">
+                    <h3>Neha Sharma</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"I regularly visit for keratin treatments and skin care. The quality of products they use is
+                        fantastic. Always satisfied!"</p>
+                </div>
+                <div class="review-card">
+                    <img src="./images/art 5.jpg" alt="Customer">
+                    <h3>Kritika</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>"Loved the welcoming staff and beautiful interior. They really listened to what I wanted and the
+                        results were flawless."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>Hair Salon</h2>
+        <p>Professional Haircare & Beauty Services</p>
+        <p>Email: hairsalon@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>© 2026 Hair Salon. All Rights Reserved.</p>
+        <p>221B Baker Street</p>
+        <p>Park Road</p>
+        <p>Chandigarh- 215852</p>
+    </footer>
+
+</body>
+
+</html>

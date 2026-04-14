@@ -1,0 +1,248 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+body {
+    background: #fdfaf6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Premium Navbar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background: rgba(10, 10, 10, 0.95) !important;
+    padding: 15px 50px !important;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    width: 100%;
+}
+
+nav .logo img {
+    width: 60px !important;
+    margin-right: 40px !important;
+    border-radius: 50% !important;
+    border: 2px solid gold;
+    transition: transform 0.4s ease;
+}
+
+nav .logo img:hover {
+    transform: rotate(360deg);
+}
+
+nav a {
+    color: white !important;
+    text-decoration: none;
+    font-size: 17px !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: gold;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: gold !important;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Premium Footer */
+footer {
+    background: #0a0a0a !important;
+    color: #f1f1f1 !important;
+    text-align: center !important;
+    padding: 60px 20px !important;
+    width: 100% !important;
+    margin-top: auto;
+    border-top: 3px solid gold;
+    background-image: none !important;
+}
+
+footer h2 {
+    margin-bottom: 15px !important;
+    font-size: 28px !important;
+    color: gold !important;
+    letter-spacing: 2px !important;
+}
+
+footer p {
+    margin: 8px 0 !important;
+    font-size: 15px !important;
+    color: #ccc !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* Global Buttons */
+.premium-btn, .hero-btn, .btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background: linear-gradient(135deg, gold, #d4af37) !important;
+    color: black !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    border-radius: 50px !important;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    transition: all 0.4s ease !important;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.premium-btn:hover, .hero-btn:hover, .btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.6);
+    background: linear-gradient(135deg, #fff, gold) !important;
+}
+
+/* Experience Showcase Section added to index and gallery */
+.experience-showcase {
+    background: #0a0a0a;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    color: white;
+}
+
+.experience-showcase img {
+    width: 45%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(212,175,55,0.3);
+    border: 3px solid gold;
+    transition: 0.5s;
+}
+
+.experience-showcase img:hover {
+    transform: scale(1.02);
+}
+
+.experience-content {
+    width: 50%;
+}
+
+.experience-content h2 {
+    font-size: 45px;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.experience-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.experience-content ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.experience-content ul li {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 10px;
+}
+.experience-content ul li::before {
+    content: '⭐';
+    margin-right: 10px;
+}
+
+/* Floating Badges */
+.floating-features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 10%;
+    background: #fff;
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.05);
+    margin-top: -50px;
+    position: relative;
+    border-radius: 20px;
+    z-index: 10;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.feature-badge {
+    text-align: center;
+    color: #333;
+}
+.feature-badge h3 {
+    font-size: 30px;
+    color: #b27b42;
+    margin-bottom: 5px;
+}
+
+/* Global Text Contrast Consistency */
+h1, h2, h3, h4, h5, h6 {
+    color: #222 !important;
+}
+
+p, span, li {
+    color: #555 !important;
+}
+
+/* Exceptions for dark backgrounds and Image Overlays */
+.hero h1, .hero p, .overlay h1, .overlay p, .experience-showcase h2, .experience-showcase p, .experience-showcase li {
+    color: white !important;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0px 0px 20px rgba(0, 0, 0, 0.6);
+}
+
+footer * {
+    color: white !important;
+}
+
+.appointment * {
+    color: white !important;
+}
+
+.appointment button, .appointment button *, .hero .hero-btn, .hero .premium-btn, .hero .btn, .overlay .btn {
+    color: black !important;
+    text-shadow: none !important;
+}
+
+.experience-content h2, footer h2, .overlay h1 {
+    color: gold !important;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.feature-badge h3, .price-card h3, .price, .small-title {
+    color: #b27b42 !important;
+}
+
+.price-card span {
+    color: #777 !important;
+}

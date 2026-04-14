@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: url("./images/hair9.jpg") no-repeat center/cover;
+            position: relative;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            height: 100%;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .overlay h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+            color: gold;
+        }
+
+        .overlay p {
+            font-size: 22px;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        /* GALLERY SECTION */
+        .gallery-section {
+            padding: 80px 5%;
+            background: #fdfaf6;
+            text-align: center;
+        }
+
+        .gallery-section h2 {
+            font-size: 40px;
+            margin-bottom: 50px;
+            color: #b27b42;
+            letter-spacing: 2px;
+        }
+
+        /* GRID LAYOUT  */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* CARD STYLE */
+        .card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s ease, filter 0.5s ease;
+        }
+
+        /* TEXT OVER IMAGE */
+        .card h3 {
+            position: absolute;
+            bottom: -60px;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.85);
+            color: gold;
+            padding: 15px;
+            transition: bottom 0.4s ease;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0;
+            backdrop-filter: blur(5px);
+        }
+
+        /* HOVER EFFECT */
+        .card:hover img {
+            transform: scale(1.08);
+            filter: brightness(60%);
+        }
+
+        .card:hover h3 {
+            bottom: 0;
+        }
+
+        @media (max-width: 900px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery-container {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+        <nav>
+        <div class="logo">
+            <img src="./images/salon2.jpg" alt="Hair Salon Logo">
+        </div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="aboutUs.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="appointment.html">Appointment</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="overlay">
+            <h1>Our Salon Gallery</h1>
+            <p>Experience beauty, style & perfection. Take a look at the stunning transformations created by our expert
+                stylists.</p>
+            <a href="#gallery" class="premium-btn">Explore Gallery</a>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery-section">
+        <h2>OUR PORTFOLIO</h2>
+        <div class="gallery-container">
+            <div class="card">
+                <img src="./images/haircut.jpg" alt="Hair Cut">
+                <h3>Hair Cut (Women)</h3>
+            </div>
+            <div class="card">
+                <img src="./images/haircolouring.jpg" alt="Hair Coloring">
+                <h3>Hair Coloring</h3>
+            </div>
+            <div class="card">
+                <img src="./images/hair7.jpg" alt="Hair Styling">
+                <h3>Hair Styling</h3>
+            </div>
+            <div class="card">
+                <img src="./images/beard.jpg" alt="Beard Trim">
+                <h3>Beard Trim</h3>
+            </div>
+            <div class="card">
+                <img src="./images/cut1.webp" alt="Haircut Men">
+                <h3>Haircut (Men)</h3>
+            </div>
+            <div class="card">
+                <img src="./images/hairspa.jpg" alt="Hair Spa">
+                <h3>Hair Spa</h3>
+            </div>
+            <div class="card">
+                <img src="./images/smoothining.jpg" alt="Hair smoothing">
+                <h3>Hair Smoothing</h3>
+            </div>
+            <div class="card">
+                <img src="./images/keratin.jpg" alt="Keratin Treatment">
+                <h3>Keratin Treatment</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED VIDEO SECTION -->
+    <section class="experience-showcase">
+        <div class="experience-content">
+            <h2>Experience Perfection</h2>
+            <p>Step into our world of premium haircare and beauty. Experience how our expert stylists transform looks with
+                precision, passion, and top-tier products. We guarantee a luxurious experience.</p>
+            <ul>
+                <li>Expert Stylists with 10+ Years Experience</li>
+                <li>Premium & Organic Hair Products</li>
+                <li>Hygienic and Relaxing Environment</li>
+            </ul>
+            <a href="appointment.html" class="premium-btn">Book Your Session</a>
+        </div>
+        <img src="./images/spa2.webp" alt="Experience Perfection at our Salon">
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Hair Salon</h2>
+        <p>Professional Haircare & Beauty Services</p>
+        <p>Email: hairsalon@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>© 2026 Hair Salon. All Rights Reserved.</p>
+        <p>221B Baker Street</p>
+        <p>Park Road</p>
+        <p>Chandigarh- 215852</p>
+    </footer>
+
+</body>
+
+</html>

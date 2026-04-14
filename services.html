@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Hair Salon Services</title>
+
+    <style>
+        /* GENERAL */
+
+
+
+        /* NAVBAR */
+
+
+
+
+
+
+
+
+
+
+        /* HERO IMAGE */
+
+        .hero {
+            height: 80vh;
+            background: url("./images/nn.webp") center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+        }
+
+        /* SERVICES MENU */
+
+        /* SERVICES MENU */
+
+        .services-menu {
+            padding: 80px 40px;
+            background: #f7f5f2;
+            text-align: center;
+        }
+
+        .services-menu h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .service-subtitle {
+            color: #777;
+            margin-bottom: 50px;
+        }
+
+
+        /* GRID */
+
+        .menu-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+
+        /* CARD */
+
+        .menu-card {
+            width: 250px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.4s;
+            cursor: pointer;
+        }
+
+        /* IMAGE */
+
+        .menu-card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+
+        /* TITLE */
+
+        .menu-card h3 {
+            margin-top: 15px;
+            font-size: 20px;
+        }
+
+
+        /* PRICE */
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #b27b42;
+            margin-top: 8px;
+        }
+
+
+        /* HOVER EFFECT */
+
+        .menu-card:hover {
+
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+
+        }
+
+        /* APPOINTMENT SECTION */
+
+        .appointment {
+            background: linear-gradient(135deg, #684e0c, #6a5413);
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+            border-radius: 20px;
+            margin: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .appointment h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .appointment p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .appointment button {
+            background: white;
+            color: #7d6812;
+            border: none;
+            padding: 15px 35px;
+            font-size: 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .appointment button:hover {
+            background: #785819;
+            color: white;
+            transform: scale(1.08);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* PRICING SECTION */
+
+        .pricing {
+            background: #f7f5f2;
+            text-align: center;
+            padding: 80px 40px;
+        }
+
+        .small-title {
+            letter-spacing: 4px;
+            color: #b27b42;
+            font-weight: bold;
+        }
+
+        .main-title {
+            font-size: 50px;
+            margin: 10px 0;
+        }
+
+        .subtitle {
+            color: #777;
+            margin-bottom: 50px;
+        }
+
+
+        /* CONTAINER */
+
+        .price-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+
+        /* PRICE CARD */
+
+        .price-card {
+
+            background: white;
+            width: 300px;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            transition: 0.4s;
+            cursor: pointer;
+        }
+
+        /* HOVER EFFECT */
+
+        .price-card:hover {
+
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+        }
+
+
+        /* SERVICE TITLE */
+
+        .price-card h3 {
+            color: #b27b42;
+            margin-bottom: 10px;
+        }
+
+
+        /* PRICE */
+
+        .price-card h2 {
+            font-size: 35px;
+            margin: 10px 0;
+        }
+
+        .price-card span {
+            font-size: 14px;
+            color: gray;
+        }
+
+
+        /* LIST */
+
+        .price-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .price-card ul li {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            color: #555;
+        }
+
+
+        /* BUTTON */
+
+        .price-card button {
+
+            background: #b27b42;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+
+        }
+
+        .price-card button:hover {
+            background: black;
+        }
+
+        /* FOOTER */
+    </style>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+        <nav>
+        <div class="logo">
+            <img src="./images/salon2.jpg" alt="Hair Salon Logo">
+        </div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="aboutUs.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="appointment.html">Appointment</a>
+    </nav>
+
+
+    <!-- HERO IMAGE -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>Our Hair Services</h1>
+
+            <p>Professional haircare and styling services</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES MENU -->
+
+    <!-- SERVICES MENU -->
+
+    <section class="services-menu">
+
+        <h1>Our Salon Services</h1>
+        <p class="service-subtitle">Professional haircare services for men and women</p>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+
+                <img src="./images/cut1.webp">
+
+                <h3>Hair Cut</h3>
+                <p>Our expert stylists take special care
+                    to give you the perfect haircut that suits your face shape and lifestyle.</p>
+
+
+                <p class="price">₹300</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1">
+
+                <h3>Beard Trim</h3>
+                <p>Whether you want a simple trim, a trendy new look,
+                    or a complete makeover, our expert stylists ensure precision</p>
+
+                <p class="price">₹200</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="./images/haircolouring.jpg">
+
+                <h3>Hair Coloring</h3>
+                <p>From natural shades to bold fashion colors,
+                    our expert stylists use high-quality products to give you
+                    vibrant, long-lasting results.</p>
+
+                <p class="price">₹800</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="./images/hairspa.jpg">
+
+                <h3>Hair Spa</h3>
+                <p>Our experts use premium products to deeply condition your hair,
+                    reduce dryness, and repair damage
+                    caused by pollution and styling.</p>
+
+                <p class="price">₹1200</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e">
+
+                <h3>Hair Smoothening</h3>
+                <p>This treatment helps control unruly hair,
+                    adds shine, and makes your hair more manageable.</p>
+
+                <p class="price">₹2500</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="./images/hair7.jpg">
+
+                <h3>Hair Styling</h3>
+                <p>
+                    Get the perfect look for any occasion with our professional hair styling services.
+                    From everyday styles to party and bridal looks.
+                </p>
+
+                <p class="price">₹900</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="./images/hairspa.jpg">
+
+                <h3>Hair Treatment</h3>
+                <p>
+                    Restore the health and beauty of your hair with our advanced hair treatment services.
+                    We offer solutions for hair fall, dandruff, dryness.
+                </p>
+
+                <p class="price">₹1500</p>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <img src="./images/hair5.jpg">
+
+                <h3>Hair Wash & Blow Dry</h3>
+                <p>
+                    Refresh your look with our professional hair wash and blow dry service.
+                    We gently cleanse your hair using quality shampoos and conditioners.
+                </p>
+
+                <p class="price">₹400</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- APPOINTMENT SECTION -->
+
+    <section class="appointment">
+
+        <h1>Book Your Appointment</h1>
+
+        <p>Get the best hair styling experience with our experts.</p>
+
+        <button onclick="openAppointment()">Book Appointment</button>
+
+    </section>
+
+
+    <section class="pricing">
+
+        <p class="small-title">PRICING</p>
+        <h1 class="main-title">OUR OFFERS</h1>
+
+        <p class="subtitle">
+            Professional hair services for men and women with affordable prices
+        </p>
+
+
+        <div class="price-container">
+
+
+            <!-- MEN HAIR SERVICES -->
+
+            <div class="price-card">
+
+                <h3>MEN HAIR</h3>
+
+                <h2>₹2300<span>/ session</span></h2>
+
+                <ul>
+
+                    <li>Hair Cut</li>
+                    <li>Hair Styling</li>
+                    <li>Hair Coloring</li>
+                    <li>Hair Spa</li>
+                    <li>Hair Treatment</li>
+
+                </ul>
+
+                <button onclick="openAppointment('Men Hair Package')">Book now</button>
+
+            </div>
+
+
+
+            <!-- WOMEN HAIR SERVICES -->
+
+            <div class="price-card">
+
+                <h3>WOMEN HAIR</h3>
+
+                <h2>₹2500 <span>/ session</span></h2>
+
+                <ul>
+
+                    <li>Hair Cut</li>
+                    <li>Hair Styling</li>
+                    <li>Hair Coloring</li>
+                    <li>Hair Smoothening</li>
+                    <li>Hair Spa</li>
+
+                </ul>
+
+                <button onclick="openAppointment('Women Hair Package')">Book now</button>
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Hair Salon</h2>
+
+        <p>Professional Haircare & Beauty Services</p>
+
+        <p>Email: hairsalon@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>© 2026 Hair Salon. All Rights Reserved.</p>
+
+        <p>221B Baker Street</p>
+        <p>Park Road</p>
+        <p>Chandigarh- 215852</p>
+
+    </footer>
+
+
+
+    <script>
+        function openAppointment(service) {
+
+            if (service) {
+                window.location.href = "appointment.html?service=" + encodeURIComponent(service);
+            } else {
+                window.location.href = "appointment.html";
+            }
+
+        }
+    </script>
+
+</body>
+
+</html>

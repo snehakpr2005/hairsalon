@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hair Salon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* GENERAL */
+
+
+
+
+
+        /* NAVBAR */
+
+
+
+
+
+
+
+
+
+
+
+        /* HERO SECTION */
+
+        .hero {
+            height: 500px;
+            background: url("./images/ll.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .hero-btn {
+            padding: 12px 30px;
+            background: gold;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .hero-btn:hover {
+            background: white;
+        }
+
+
+
+        /* SERVICES SECTION */
+
+        .salon-section {
+            padding: 80px 0;
+            background: #e9e6df;
+        }
+
+        .services {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 85%;
+            margin: auto;
+        }
+
+        .service-box {
+            text-align: center;
+            width: 25%;
+        }
+
+        .service-box img {
+            width: 100%;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+
+        .service-box img:hover {
+            transform: scale(1.05);
+        }
+
+        .service-box p {
+            margin-top: 10px;
+            color: #140707;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: larger;
+        }
+
+
+
+        /* CENTER TEXT CARD */
+
+        .center-text {
+            background: #f2efe9;
+            padding: 40px;
+            width: 35%;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .center-text img {
+            width: 80px;
+            margin-bottom: 10px;
+            border-radius: 50%;
+        }
+
+        .center-text h3 {
+            letter-spacing: 4px;
+            color: #666;
+        }
+
+        .center-text h1 {
+            margin-top: 10px;
+        }
+
+        .center-text hr {
+            width: 70%;
+            margin: 20px auto;
+            border: 1px dashed #c9a36d;
+        }
+
+        .center-text p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+
+
+        /* GALLERY SECTION */
+
+        .gallery {
+            padding: 80px 5%;
+            text-align: center;
+            background: white;
+        }
+
+        .gallery h2 {
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .carousel {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .carousel-track {
+            display: flex;
+            width: 250%;
+            animation: slide 20s linear infinite;
+        }
+
+        .img-box {
+            width: 10%;
+            flex: 0 0 10%;
+            box-sizing: border-box;
+            text-align: center;
+            position: relative;
+            padding: 10px;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+
+        .img-box p {
+            margin: 5px 0;
+            font-size: larger;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+
+
+        /* HOVER FILTER EFFECT */
+
+        .img-box:hover img {
+            transform: scale(1.05);
+            filter: grayscale(100%);
+        }
+
+
+
+        /* CAROUSEL ANIMATION */
+
+        @keyframes slide {
+
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+
+        }
+
+
+
+        /* FOOTER */
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <div class="logo">
+            <img src="./images/salon2.jpg" alt="Hair Salon Logo">
+        </div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="aboutUs.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="appointment.html">Appointment</a>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>Beautiful Hair Starts Here</h1>
+
+            <p>Professional haircare for men and women</p>
+
+            <a href="services.html" class="hero-btn">View Services</a>
+
+
+        </div>
+
+    </section>
+
+    <!-- BADGES SECTION -->
+    <div class="floating-features">
+        <div class="feature-badge">
+            <h3>1000+</h3>
+            <p>Happy Clients</p>
+        </div>
+        <div class="feature-badge">
+            <h3>20+</h3>
+            <p>Expert Stylists</p>
+        </div>
+        <div class="feature-badge">
+            <h3>15 Yrs</h3>
+            <p>Of Excellence</p>
+        </div>
+    </div>
+
+
+    <!-- SERVICES PREVIEW -->
+
+    <section class="salon-section">
+
+        <div class="services">
+
+            <div class="service-box">
+                <h2>Men Services</h2>
+                <img src="./images/cut1.webp">
+                <p>Haircut, Beard Trim, Styling</p>
+            </div>
+
+            <div class="center-text">
+                <img src="./images/salon2.jpg">
+                <h3>HAIRCARE</h3>
+                <h1>Welcome To Hair Salon</h1>
+                <hr>
+                <p>
+                    We provide professional hair styling and treatments. Our salon is dedicated
+                    to providing high-quality hair care services for both men and women.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <h2>Women Services</h2>
+                <img src="./images/spa2.webp">
+                <p>Hair Spa, Coloring, Smoothening</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <section class="gallery">
+
+        <h2>OUR SALON ARTISTS</h2>
+
+        <div class="carousel">
+
+            <div class="carousel-track">
+
+                <!-- FIRST SET -->
+                <div class="img-box">
+                    <img src="./images/art 2.jpg">
+                    <p>Nicole Simon</p>
+                    <p>(Director)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 3.jpg">
+                    <p>John Doe</p>
+                    <p>(Stylist)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 4.jpg">
+                    <p>Emma Stone</p>
+                    <p>(Stylist)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 5.jpg">
+                    <p>John Smith</p>
+                    <p>(Colorist)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 6.jpg">
+                    <p>Alice Johnson</p>
+                    <p>(Stylist)</p>
+                </div>
+
+                <!-- SECOND SET (Duplicated for seamless scroll) -->
+                <div class="img-box">
+                    <img src="./images/art 7.jpg">
+                    <p>Nicole Simon</p>
+                    <p>(Director)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art1.jpg">
+                    <p>John Doe</p>
+                    <p>(Stylist)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 8.jpg">
+                    <p>Emma Stone</p>
+                    <p>(Stylist)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 9.jpg">
+                    <p>John Smith</p>
+                    <p>(Colorist)</p>
+                </div>
+
+                <div class="img-box">
+                    <img src="./images/art 20.jpg">
+                    <p>Alice Johnson</p>
+                    <p>(Stylist)</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- FEATURED VIDEO SECTION -->
+    <section class="experience-showcase">
+        <div class="experience-content">
+            <h2>Experience Perfection</h2>
+            <p>Step into our world of premium haircare and beauty. Experience how our expert stylists transform looks with
+                precision, passion, and top-tier products. We guarantee a luxurious experience.</p>
+            <ul>
+                <li>Expert Stylists with 10+ Years Experience</li>
+                <li>Premium & Organic Hair Products</li>
+                <li>Hygienic and Relaxing Environment</li>
+            </ul>
+            <a href="appointment.html" class="premium-btn">Book Your Session</a>
+        </div>
+        <img src="./images/spa2.webp" alt="Experience Perfection at our Salon">
+    </section>
+
+
+    <footer>
+
+        <h2>Hair Salon</h2>
+
+        <p>Professional Haircare & Beauty Services</p>
+
+        <p>Email: hairsalon@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>© 2026 Hair Salon. All Rights Reserved.</p>
+
+        <p>221B Baker Street</p>
+        <p>Park Road</p>
+        <p>Chandigarh- 215852</p>
+
+    </footer>
+
+</body>
+
+</html>
